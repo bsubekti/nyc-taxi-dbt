@@ -3,3 +3,4 @@ dbt_packages/
 logs/
 *.duckdb.wal
 .env
+.DS_Store
